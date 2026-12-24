@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "agnostic-vitalism-paper",
+    "title": "Agnostic Vitalism: Intrinsic Agency and the Limits of Biological Explanation",
+    "date": "2026-12-24",
+    "status": "published",
+    "provenance": "pipeline",
+    "concept_doi": "10.5281/zenodo.25587366",
+    "version_doi": "10.5281/zenodo.25587367",
+    "doi_url": "https://doi.org/10.5281/zenodo.25587366",
+    "page_url": "https://parishwolfe.com/agnostic-vitalism-paper/",
+    "pdf_url": "https://parishwolfe.com/agnostic-vitalism-paper/Agnostic_Vitalism.pdf",
+    "repo_url": "https://github.com/parishwolfe/agnostic-vitalism-paper",
+    "abstract": "Living systems sense conditions, regulate themselves, and alter their own trajectories across scales of organization, from single cells to human beings. These capacities have increasingly detailed biological explanations. Whether their causal basis is exhausted by those explanations remains a distinct philosophical question. This paper proposes agnostic vitalism as a provisional stance toward that question, and intrinsic agency as the possibility that living systems possess a causal capacity, denoted ψ, whose ultimate basis remains undetermined. The proposal distinguishes observable biological agency from an additional, empirically unestablished causal principle. It extends the author’s earlier account of human volition to a hypothesis of continuity across life while retaining emergence, undiscovered physical mechanisms, and irreducible agency as competing possibilities. The paper outlines conditions under which an independent ψ could become empirically meaningful and situates the proposal within a wider philosophy of epistemic restraint."
+  },
+  {
+    "slug": "relational-geometry-paper",
+    "title": "Relational Geometry: Finding missing relationships across domains",
+    "date": "2026-12-21",
+    "status": "published",
+    "provenance": "pipeline",
+    "concept_doi": "10.5281/zenodo.25506459",
+    "version_doi": "10.5281/zenodo.25506460",
+    "doi_url": "https://doi.org/10.5281/zenodo.25506459",
+    "page_url": "https://parishwolfe.com/relational-geometry-paper/",
+    "pdf_url": "https://parishwolfe.com/relational-geometry-paper/Relational_Geometry.pdf",
+    "repo_url": "https://github.com/parishwolfe/relational-geometry-paper",
+    "abstract": "Can a model predict a missing relationship in one field by finding a similar arrangement of known relationships in another? I propose a test in which the model aligns two partial descriptions, measures how much information they can share, and predicts a withheld relation. The central hypothesis is that the savings from a shared description can help distinguish productive analogies from superficial matches."
+  },
+  {
+    "slug": "recursive-agency-paper",
+    "title": "Recursive Agency: Human Behavior as a Recursive, State-Dependent Process: A conceptual architecture for choice, execution, and outcome",
+    "date": "2026-12-19",
+    "status": "published",
+    "provenance": "pipeline",
+    "concept_doi": "10.5281/zenodo.25422368",
+    "version_doi": "10.5281/zenodo.25422369",
+    "doi_url": "https://doi.org/10.5281/zenodo.25422368",
+    "page_url": "https://parishwolfe.com/recursive-agency-paper/",
+    "pdf_url": "https://parishwolfe.com/recursive-agency-paper/Recursive_Agency_Human_Behavior_as_a_Recursive_State_Dependent_Process.pdf",
+    "repo_url": "https://github.com/parishwolfe/recursive-agency-paper",
+    "abstract": "A person can choose a course of action, carry it out as intended, and still obtain an unexpected result. A model that infers choice from the result alone loses the distinction between changes in preference, capacity, and circumstance. This paper presents a recursive account in which biological constraints and learning shape how a person interprets a situation, anticipates consequences, and values available actions. Conditions can change at each stage. Actions and outcomes can, in turn, alter the conditions of later decisions. A behavioral equation and its component processes formalize these relationships. A repeated-choice experiment provides a design for empirical evaluation. The framework reserves a role for volitional agency while leaving its independent measurement open."
+  },
+  {
+    "slug": "derivative-Information-paper",
+    "title": "Derivative Information: Reconstructing the unobserved in human cognition and artificial intelligence",
+    "date": "2026-11-30",
+    "status": "published",
+    "provenance": "pre-pipeline",
+    "concept_doi": "10.5281/zenodo.24666415",
+    "version_doi": "10.5281/zenodo.24666416",
+    "doi_url": "https://doi.org/10.5281/zenodo.24666415",
+    "page_url": "https://parishwolfe.com/derivative-Information-paper/",
+    "pdf_url": "https://parishwolfe.com/derivative-Information-paper/Derivative_Information.pdf",
+    "repo_url": "https://github.com/parishwolfe/derivative-Information-paper",
+    "abstract": "Human beings routinely reach conclusions about information they have never directly encountered. They anticipate decisions, recognize concealed inconsistencies, reconstruct past events and connect knowledge across apparently unrelated domains. This paper proposes Derivative Information (DI) as a framework for understanding and improving this process. DI is the provisional informational output of inference: a conclusion, assumption or connected set of propositions derived from available facts, observations, artifacts and domain knowledge, potentially through multiple recursive steps. Its practical value depends on the strength of its support rather than the availability of direct verification. The paper develops two applications: a deliberate practice for making implicit human reasoning explicit and a computational architecture that searches from both established facts and observed outcomes toward missing explanatory links. The framework integrates existing ideas from abduction, analogical reasoning, causal inference and bidirectional search without asserting that these underlying processes are newly discovered."
+  },
+  {
+    "slug": "before-permission-document",
+    "title": "Before Permission: Universal Physical Sovereignty",
+    "date": "2026-11-28",
+    "status": "published",
+    "provenance": "pre-pipeline",
+    "concept_doi": "10.5281/zenodo.24633136",
+    "version_doi": "10.5281/zenodo.24633137",
+    "doi_url": "https://doi.org/10.5281/zenodo.24633136",
+    "page_url": "https://parishwolfe.com/before-permission-document/",
+    "pdf_url": "https://parishwolfe.com/before-permission-document/Before_Permission.pdf",
+    "repo_url": "https://github.com/parishwolfe/before-permission-document",
+    "abstract": "Every human being possesses, by virtue of existence, an equal inherent entitlement to the physical universe: to access, understand, acquire, possess, use and transform matter and energy. That entitlement does not originate in institutional permission."
+  }
+]

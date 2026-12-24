@@ -1,0 +1,15 @@
+{
+  "_comment": "Template for manually adding a pre-pipeline unminted work to data/papers.json. Remove this _comment key before pasting into data/papers.json, then run: python3 scripts/build.py",
+  "slug": "earlier-work-slug",
+  "title": "Title of Earlier Work",
+  "date": "2025-06-15",
+  "status": "unminted",
+  "provenance": "pre-pipeline",
+  "concept_doi": null,
+  "version_doi": null,
+  "doi_url": null,
+  "page_url": "https://parishwolfe.com/earlier-work-slug/",
+  "pdf_url": "https://parishwolfe.com/earlier-work-slug/Earlier_Work.pdf",
+  "repo_url": "https://github.com/parishwolfe/earlier-work-slug",
+  "abstract": "Concise plain-text summary of the work."
+}
