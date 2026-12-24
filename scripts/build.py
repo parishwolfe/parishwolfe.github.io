@@ -563,6 +563,35 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
       padding-bottom: 2rem;
       margin-bottom: 2.5rem;
     }}
+    .header-top {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 1.25rem;
+    }}
+    .header-intro {{
+      min-width: 0;
+      flex: 0 1 25rem;
+    }}
+    .header-mark {{
+      flex: 1 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-right: 1.25rem;
+    }}
+    .site-rocket {{
+      display: block;
+      width: 112px;
+      height: 112px;
+      object-fit: contain;
+    }}
+    @media (prefers-color-scheme: dark) {{
+      .site-rocket {{
+        filter: drop-shadow(0 0 1.5px rgba(255, 255, 255, 0.28));
+      }}
+    }}
     .kicker {{
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 0.78rem;
@@ -579,7 +608,7 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
       letter-spacing: -0.02em;
     }}
     p.site-bio {{
-      margin: 0 0 1.25rem;
+      margin: 0;
       color: var(--muted);
       font-size: 1.05rem;
       max-width: 40rem;
@@ -852,6 +881,10 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
     }}
     @media (max-width: 600px) {{
       .container {{ padding: 2.25rem 1.1rem 3.5rem; }}
+      .header-top {{ gap: 1rem; }}
+      .header-intro {{ flex: 1 1 auto; }}
+      .header-mark {{ flex: 0 0 auto; padding-right: 0; }}
+      .site-rocket {{ width: 76px; height: 76px; }}
       article.paper-card {{ padding: 1.2rem 1.15rem; }}
     }}
     @media print {{
@@ -864,9 +897,16 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
 <body>
   <div class="container">
     <header class="site-header">
-      <div class="kicker">Independent Research Archive</div>
-      <h1 class="site-title">{html.escape(AUTHOR_NAME)}</h1>
-      <p class="site-bio">Open reading editions, archival PDFs, source repositories, and Zenodo DOIs.</p>
+      <div class="header-top">
+        <div class="header-intro">
+          <div class="kicker">Independent Research Archive</div>
+          <h1 class="site-title">{html.escape(AUTHOR_NAME)}</h1>
+          <p class="site-bio">Open reading editions, archival PDFs, source repositories, and Zenodo DOIs.</p>
+        </div>
+        <div class="header-mark">
+          <img class="site-rocket" src="assets/rocket-58.2825.png" alt="Arctan rocket emblem" width="112" height="112">
+        </div>
+      </div>
       <div class="identity-bar">
         <a class="id-pill" href="{html.escape(AUTHOR_ORCID_URL)}" rel="me author">{orcid_svg}<span>ORCID: {html.escape(AUTHOR_ORCID)}</span></a>
         <a class="id-pill" href="{html.escape(AUTHOR_GITHUB_URL)}" rel="me">{github_svg}<span>github.com/{html.escape(AUTHOR_GITHUB_USER)}</span></a>

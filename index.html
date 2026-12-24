@@ -353,6 +353,35 @@
       padding-bottom: 2rem;
       margin-bottom: 2.5rem;
     }
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .header-intro {
+      min-width: 0;
+      flex: 0 1 25rem;
+    }
+    .header-mark {
+      flex: 1 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-right: 1.25rem;
+    }
+    .site-rocket {
+      display: block;
+      width: 112px;
+      height: 112px;
+      object-fit: contain;
+    }
+    @media (prefers-color-scheme: dark) {
+      .site-rocket {
+        filter: drop-shadow(0 0 1.5px rgba(255, 255, 255, 0.28));
+      }
+    }
     .kicker {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 0.78rem;
@@ -369,7 +398,7 @@
       letter-spacing: -0.02em;
     }
     p.site-bio {
-      margin: 0 0 1.25rem;
+      margin: 0;
       color: var(--muted);
       font-size: 1.05rem;
       max-width: 40rem;
@@ -642,6 +671,10 @@
     }
     @media (max-width: 600px) {
       .container { padding: 2.25rem 1.1rem 3.5rem; }
+      .header-top { gap: 1rem; }
+      .header-intro { flex: 1 1 auto; }
+      .header-mark { flex: 0 0 auto; padding-right: 0; }
+      .site-rocket { width: 76px; height: 76px; }
       article.paper-card { padding: 1.2rem 1.15rem; }
     }
     @media print {
@@ -654,9 +687,16 @@
 <body>
   <div class="container">
     <header class="site-header">
-      <div class="kicker">Independent Research Archive</div>
-      <h1 class="site-title">Parish Wolfe</h1>
-      <p class="site-bio">Open reading editions, archival PDFs, source repositories, and Zenodo DOIs.</p>
+      <div class="header-top">
+        <div class="header-intro">
+          <div class="kicker">Independent Research Archive</div>
+          <h1 class="site-title">Parish Wolfe</h1>
+          <p class="site-bio">Open reading editions, archival PDFs, source repositories, and Zenodo DOIs.</p>
+        </div>
+        <div class="header-mark">
+          <img class="site-rocket" src="assets/rocket-58.2825.png" alt="Arctan rocket emblem" width="112" height="112">
+        </div>
+      </div>
       <div class="identity-bar">
         <a class="id-pill" href="https://orcid.org/0009-0001-6178-0720" rel="me author"><svg class="icon-orcid" viewBox="0 0 256 256" width="16" height="16" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#ffffff" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg><span>ORCID: 0009-0001-6178-0720</span></a>
         <a class="id-pill" href="https://github.com/parishwolfe" rel="me"><svg class="icon-gh" viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>github.com/parishwolfe</span></a>
