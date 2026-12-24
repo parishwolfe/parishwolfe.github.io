@@ -223,9 +223,6 @@ def _render_paper_card(paper: dict[str, Any], cite_key: str) -> str:
     repo_url = str(paper.get("repo_url") or "").strip() or None
     abstract = str(paper.get("abstract") or "").strip()
 
-    status_class = "badge-published" if published else "badge-unminted"
-    status_label = "Published" if published else "Unminted"
-
     doi_meta_html = ""
     if published and primary_doi and doi_url:
         title_attr = (
@@ -316,8 +313,9 @@ def _render_paper_card(paper: dict[str, Any], cite_key: str) -> str:
         f'      <article class="paper-card" id="{html.escape(slug)}">',
         '        <div class="paper-meta">',
         f'          <time datetime="{html.escape(date_iso)}">{html.escape(date_label)}</time>',
-        f'          <span class="status-badge {status_class}">{status_label}</span>',
     ]
+    if not published:
+        parts.append('          <span class="status-badge badge-unminted">Unminted</span>')
     if doi_meta_html:
         parts.append(f"          {doi_meta_html}")
     parts.extend(
@@ -517,9 +515,6 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
       --accent-soft: #eff4ff;
       --border: #e4e1d8;
       --code-bg: #f4f2ec;
-      --badge-pub-bg: #edf7ed;
-      --badge-pub-text: #1b5e20;
-      --badge-pub-border: #c8e6c9;
       --badge-unm-bg: #f3f1eb;
       --badge-unm-text: #5a574f;
       --badge-unm-border: #dedad0;
@@ -535,9 +530,6 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
         --accent-soft: #1e2638;
         --border: #2b2e37;
         --code-bg: #20232b;
-        --badge-pub-bg: #16291b;
-        --badge-pub-text: #86d896;
-        --badge-pub-border: #25472d;
         --badge-unm-bg: #22252d;
         --badge-unm-text: #a9a69d;
         --badge-unm-border: #333744;
@@ -702,11 +694,6 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
       letter-spacing: 0.03em;
       text-transform: uppercase;
       border: 1px solid transparent;
-    }}
-    .badge-published {{
-      background: var(--badge-pub-bg);
-      color: var(--badge-pub-text);
-      border-color: var(--badge-pub-border);
     }}
     .badge-unminted {{
       background: var(--badge-unm-bg);
