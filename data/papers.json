@@ -70,6 +70,20 @@
     "abstract": "Every human being possesses, by virtue of existence, an equal inherent entitlement to the physical universe: to access, understand, acquire, possess, use and transform matter and energy. That entitlement does not originate in institutional permission."
   },
   {
+    "slug": "natural-language-spec-e2e-testing-framework",
+    "title": "Natural Language Spec E2E Testing Framework: Natural language regression testing for the web",
+    "date": "2026-04-16",
+    "status": "unminted",
+    "provenance": "pre-pipeline",
+    "concept_doi": null,
+    "version_doi": null,
+    "doi_url": null,
+    "page_url": "https://www.linkedin.com/feed/update/urn:li:activity:7450660340704505856/",
+    "pdf_url": null,
+    "repo_url": null,
+    "abstract": "The core bet is simple: specs are stable, selectors are not. This design document proposes a local TypeScript CLI that lets developers write regression tests as plain English markdown, then uses an LLM to interpret intent and Playwright to execute against a live site. When a div becomes a section or a CSS class gets renamed, traditional tests break; an intent-driven framework does not, because it never depended on selectors in the first place — it depends on what the user is supposed to see and do. Rather than generating brittle Playwright code to maintain, the .spec.md file is the test: on every run, the LLM re-interprets the spec against the current page, plans actions, and executes them so tests fail only when behavior diverges from the spec. Designed as a free, open-source, local-first npm package with caching and bring-your-own-LLM support."
+  },
+  {
     "slug": "pathfinding-on-sparse-kv-cache-indexes",
     "title": "Pathfinding on sparse KV cache indexes: a research survey",
     "date": "2026-03-27",
