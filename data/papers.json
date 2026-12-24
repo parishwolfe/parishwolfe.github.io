@@ -70,6 +70,34 @@
     "abstract": "Every human being possesses, by virtue of existence, an equal inherent entitlement to the physical universe: to access, understand, acquire, possess, use and transform matter and energy. That entitlement does not originate in institutional permission."
   },
   {
+    "slug": "pathfinding-on-sparse-kv-cache-indexes",
+    "title": "Pathfinding on sparse KV cache indexes: a research survey",
+    "date": "2026-03-27",
+    "status": "unminted",
+    "provenance": "pre-pipeline",
+    "concept_doi": null,
+    "version_doi": null,
+    "doi_url": null,
+    "page_url": "https://www.linkedin.com/feed/update/urn:li:activity:7443440126325751808/",
+    "pdf_url": null,
+    "repo_url": null,
+    "abstract": "Current transformer architectures rely on pairwise query-key similarity to route attention — a flat, single-hop scoring mechanism that provably cannot compose multi-step reasoning chains beyond its fixed depth. We propose a two-layer architectural concept: first, construct a learned sparse index over the KV cache during inference (an area where ~80% of the mechanism is covered by recent work such as SeerAttention-R, NSA, and HashAttention); second, treat that index not as a lookup table but as a navigable graph and run pathfinding algorithms on it during chain-of-thought generation to discover multi-hop connections between deeply nested context elements that no amount of pairwise attention would surface. Two KV entries separated by 100k tokens with negligible direct similarity may nonetheless be connected through a chain of intermediate entries with moderate pairwise relevance — a path that graph traversal finds in O(hops) but flat attention scoring misses entirely. This survey examines the theoretical motivation (TC⁰ complexity bounds on fixed-depth transformers, the compositionality gap, \"hopping too late\" mechanistic failures), maps existing work across sparse attention, KV cache indexing, graph-structured reasoning, differentiable pathfinding, and memory-augmented architectures, and identifies five works that define the boundary of the gap (Diffuser, RetrievalAttention, HiP Attention, NSA, DepCache). The core finding is that while learned sparse KV indexing and graph-based ANN retrieval each exist independently, no published work combines them into a unified mechanism where pathfinding over a dynamically constructed semantic graph guides attention routing during reasoning. The concept is genuinely novel, theoretically motivated, and feasible with current hardware — though differentiability of the pathfinding loop and incremental graph maintenance during autoregressive decoding remain the primary open engineering challenges."
+  },
+  {
+    "slug": "vector-to-pixel-progressive-tokenization",
+    "title": "Vector-to-pixel progressive tokenization: a research landscape analysis",
+    "date": "2026-03-16",
+    "status": "unminted",
+    "provenance": "pre-pipeline",
+    "concept_doi": null,
+    "version_doi": null,
+    "doi_url": null,
+    "page_url": "https://www.linkedin.com/feed/update/urn:li:activity:7439447264131002368/",
+    "pdf_url": null,
+    "repo_url": null,
+    "abstract": "Starting from edges rather than pixels could fundamentally change how vision transformers see. The proposed \"Vector-to-Pixel Progressive Tokenization\" architecture — which processes images as structural primitives first, generates recognition hypotheses, then selectively adds pixel detail through a verification loop — sits at the intersection of four mature research areas that have never been formally unified. This report maps the full prior art landscape, identifies the neuroscience foundations, evaluates computational feasibility, and pinpoints the specific gaps this proposal would fill. The core finding: while individual components (coarse-to-fine processing, adaptive tokens, vector representations, iterative refinement) are well-studied, no existing work combines geometric tokenization with reasoning-driven progressive perception — making this a genuinely novel architectural contribution with strong theoretical and empirical support."
+  },
+  {
     "slug": "CodingQuantum",
     "title": "Coding Quantum: A quantum programming language review",
     "date": "2022-09-25",

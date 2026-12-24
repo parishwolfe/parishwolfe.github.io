@@ -268,8 +268,10 @@ def _render_paper_card(paper: dict[str, Any], cite_key: str) -> str:
 
     actions: list[str] = []
     if page_url:
+        page_host = urlparse(page_url).netloc.lower()
+        read_label = "Read on LinkedIn" if page_host.endswith("linkedin.com") else "Read"
         actions.append(
-            f'<a class="btn btn-primary" href="{html.escape(_site_href(page_url))}">Read</a>'
+            f'<a class="btn btn-primary" href="{html.escape(_site_href(page_url))}">{read_label}</a>'
         )
     if pdf_url:
         actions.append(
