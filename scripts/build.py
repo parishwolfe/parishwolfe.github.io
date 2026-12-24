@@ -866,7 +866,7 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
     <header class="site-header">
       <div class="kicker">Independent Research Archive</div>
       <h1 class="site-title">{html.escape(AUTHOR_NAME)}</h1>
-      <p class="site-bio">Theoretical research on agency, inference, relational structure, and natural rights. Open reading editions, archival PDFs, source repositories, and Zenodo DOIs.</p>
+      <p class="site-bio">Open reading editions, archival PDFs, source repositories, and Zenodo DOIs.</p>
       <div class="identity-bar">
         <a class="id-pill" href="{html.escape(AUTHOR_ORCID_URL)}" rel="me author">{orcid_svg}<span>ORCID: {html.escape(AUTHOR_ORCID)}</span></a>
         <a class="id-pill" href="{html.escape(AUTHOR_GITHUB_URL)}" rel="me">{github_svg}<span>github.com/{html.escape(AUTHOR_GITHUB_USER)}</span></a>
