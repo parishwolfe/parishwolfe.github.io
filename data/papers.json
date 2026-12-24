@@ -68,5 +68,20 @@
     "pdf_url": "https://parishwolfe.com/before-permission-document/Before_Permission.pdf",
     "repo_url": "https://github.com/parishwolfe/before-permission-document",
     "abstract": "Every human being possesses, by virtue of existence, an equal inherent entitlement to the physical universe: to access, understand, acquire, possess, use and transform matter and energy. That entitlement does not originate in institutional permission."
+  },
+  {
+    "slug": "CodingQuantum",
+    "title": "Coding Quantum: A quantum programming language review",
+    "date": "2022-09-25",
+    "status": "unminted",
+    "provenance": "pre-pipeline",
+    "concept_doi": null,
+    "version_doi": null,
+    "doi_url": null,
+    "page_url": null,
+    "pdf_url": null,
+    "repo_url": "https://github.com/parishwolfe/CodingQuantum",
+    "abstract": "Surveys and compares contemporary quantum programming languages and frameworks—including IBM Qiskit, Microsoft Q#, ETH Zurich Silq, Google Cirq, D-Wave Ocean, Quantum Inspire QASM, Quantinuum t|ket⟩, Rigetti Forest, and Xanadu Strawberry Fields.",
+    "note": "Written September 2022 (pre-AI)."
   }
 ]

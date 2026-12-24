@@ -137,7 +137,12 @@ def normalize_entry(payload: dict[str, Any], existing: dict[str, Any] | None = N
     else:
         abstract = _clean_abstract(base.get("abstract"))
 
-    return {
+    if "note" in payload:
+        note = _clean_opt_str(payload.get("note"))
+    else:
+        note = _clean_opt_str(base.get("note"))
+
+    entry: dict[str, Any] = {
         "slug": slug,
         "title": title,
         "date": date_val,
@@ -151,6 +156,9 @@ def normalize_entry(payload: dict[str, Any], existing: dict[str, Any] | None = N
         "repo_url": repo_url,
         "abstract": abstract,
     }
+    if note:
+        entry["note"] = note
+    return entry
 
 
 def upsert_paper(data_path: Path, payload: dict[str, Any]) -> tuple[str, dict[str, Any]]:
@@ -227,6 +235,7 @@ def _load_payload(args: argparse.Namespace) -> dict[str, Any]:
         "pdf_url": args.pdf_url,
         "repo_url": args.repo_url,
         "abstract": args.abstract,
+        "note": args.note,
     }
     for key, val in flag_map.items():
         if val is not None:
@@ -252,6 +261,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--pdf-url", default=None)
     parser.add_argument("--repo-url", default=None)
     parser.add_argument("--abstract", default=None)
+    parser.add_argument("--note", default=None)
     args = parser.parse_args(argv)
 
     payload = _load_payload(args)

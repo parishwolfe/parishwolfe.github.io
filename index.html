@@ -43,7 +43,7 @@
   },
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 5,
+    "numberOfItems": 6,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -218,6 +218,24 @@
             "name": "Zenodo",
             "url": "https://zenodo.org"
           }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "ScholarlyArticle",
+          "name": "Coding Quantum: A quantum programming language review",
+          "headline": "Coding Quantum: A quantum programming language review",
+          "datePublished": "2022-09-25",
+          "author": {
+            "@type": "Person",
+            "name": "Parish Wolfe",
+            "identifier": "https://orcid.org/0009-0001-6178-0720",
+            "url": "https://parishwolfe.com/"
+          },
+          "abstract": "Surveys and compares contemporary quantum programming languages and frameworks—including IBM Qiskit, Microsoft Q#, ETH Zurich Silq, Google Cirq, D-Wave Ocean, Quantum Inspire QASM, Quantinuum t|ket⟩, Rigetti Forest, and Xanadu Strawberry Fields.",
+          "codeRepository": "https://github.com/parishwolfe/CodingQuantum"
         }
       }
     ]
@@ -458,6 +476,15 @@
     details.abstract-more p {
       margin: 0;
       line-height: 1.64;
+    }
+    p.paper-note {
+      margin: 0.7rem 0 0;
+      padding: 0.3rem 0.75rem;
+      border-left: 2px solid var(--border);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      font-style: italic;
+      color: var(--muted);
     }
     .actions {
       display: flex;
@@ -752,6 +779,27 @@
   url          = {https://doi.org/10.5281/zenodo.24633136}
 }</code></pre>
         </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="paper-section" aria-labelledby="unminted-heading">
+      <div class="section-header">
+        <h2 id="unminted-heading">Unminted Works</h2>
+        <span class="section-count">1 work</span>
+      </div>
+      <div class="paper-list">
+      <article class="paper-card" id="CodingQuantum">
+        <div class="paper-meta">
+          <time datetime="2022-09-25">September 25, 2022</time>
+          <span class="status-badge badge-unminted">Unminted</span>
+        </div>
+        <h3 class="paper-title"><a href="https://github.com/parishwolfe/CodingQuantum">Coding Quantum: A quantum programming language review</a></h3>
+        <p class="paper-abstract">Surveys and compares contemporary quantum programming languages and frameworks—including IBM Qiskit, Microsoft Q#, ETH Zurich Silq, Google Cirq, D-Wave Ocean, Quantum Inspire QASM, Quantinuum t|ket⟩, Rigetti Forest, and Xanadu Strawberry Fields.</p>
+        <p class="paper-note">Written September 2022 (pre-AI).</p>
+        <nav class="actions" aria-label="Paper links">
+          <a class="btn" href="https://github.com/parishwolfe/CodingQuantum">GitHub</a>
+        </nav>
       </article>
       </div>
     </section>

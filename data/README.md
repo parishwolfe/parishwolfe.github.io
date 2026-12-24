@@ -18,6 +18,7 @@
 | `pdf_url` | `string \| null` | Direct PDF URL (`https://parishwolfe.com/<slug>/<Title_Slug>.pdf`), or `null` if none. |
 | `repo_url` | `string \| null` | Source GitHub repository URL (`https://github.com/parishwolfe/<slug>`), or `null` if none. |
 | `abstract` | `string` | Plain-text abstract (no raw HTML). |
+| `note` | `string` *(optional)* | Optional archival note or disclaimer rendered beneath the abstract (omitted when absent). |
 
 ## Manually Adding an Unminted Pre-Pipeline Work
 

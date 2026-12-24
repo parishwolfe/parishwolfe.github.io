@@ -142,9 +142,12 @@ def render_sitemap_xml(papers: list[dict[str, Any]]) -> str:
             lastmod = latest_date
         for field, priority in (("page_url", "0.9"), ("pdf_url", "0.8")):
             loc = str(paper.get(field) or "").strip()
-            if loc and loc not in seen_locs:
-                seen_locs.add(loc)
-                url_entries.append((loc, lastmod, priority))
+            if not loc or loc in seen_locs:
+                continue
+            if urlparse(loc).netloc.lower() != CANONICAL_DOMAIN_HOST:
+                continue
+            seen_locs.add(loc)
+            url_entries.append((loc, lastmod, priority))
 
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -241,8 +244,13 @@ def _render_paper_card(paper: dict[str, Any], cite_key: str) -> str:
         title_html = f'<a href="{html.escape(_site_href(page_url))}">{title_inner}</a>'
     elif pdf_url:
         title_html = f'<a href="{html.escape(_site_href(pdf_url))}">{title_inner}</a>'
+    elif repo_url:
+        title_html = f'<a href="{html.escape(repo_url)}">{title_inner}</a>'
     else:
         title_html = title_inner
+
+    note = str(paper.get("note") or "").strip()
+    note_html = f'        <p class="paper-note">{html.escape(note)}</p>' if note else ""
 
     abstract_html = ""
     if abstract:
@@ -318,6 +326,8 @@ def _render_paper_card(paper: dict[str, Any], cite_key: str) -> str:
     )
     if abstract_html:
         parts.append(abstract_html)
+    if note_html:
+        parts.append(note_html)
     if actions_block:
         parts.append(actions_block)
     if bibtex_html:
@@ -728,6 +738,15 @@ def render_index_html(papers: list[dict[str, Any]], cite_keys: dict[str, str]) -
     details.abstract-more p {{
       margin: 0;
       line-height: 1.64;
+    }}
+    p.paper-note {{
+      margin: 0.7rem 0 0;
+      padding: 0.3rem 0.75rem;
+      border-left: 2px solid var(--border);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      font-style: italic;
+      color: var(--muted);
     }}
     .actions {{
       display: flex;
