@@ -7,8 +7,7 @@ Data-driven, zero-framework static research hub hosted via GitHub Pages at `http
 - `data/papers.json` — Canonical catalog of published and unminted works (sorted by `date` descending). See [`data/README.md`](./data/README.md) for the schema and instructions for manually adding unminted pre-pipeline entries.
 - `scripts/bootstrap.py` — One-shot discovery script that inspects `theoretical-research-pipeline` conventions, queries Zenodo and GitHub, joins matching records, and writes `data/papers.json`.
 - `scripts/build.py` — Pure-stdlib static site generator producing `index.html`, `sitemap.xml`, and `papers.bib` at the repository root.
-- `scripts/upsert.py` — Idempotent upsert utility keyed by `slug` for merging new or updated paper metadata into `data/papers.json`.
-- `.github/workflows/register-paper.yml` — Automated hook triggered via `repository_dispatch` (`paper_published`) or `workflow_dispatch` to upsert a paper, rebuild the hub, and push back to `main`.
+- `scripts/upsert.py` — Idempotent upsert utility keyed by `slug` for merging new or updated paper metadata into `data/papers.json` (invoked locally by `theoretical-research-pipeline` Step 9; zero GitHub Actions).
 
 ## Usage
 
